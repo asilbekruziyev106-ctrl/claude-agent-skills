@@ -19,7 +19,7 @@ Free, tested skills for Claude Code, Claude.ai, Codex, Cursor and other agents t
 **Claude Code (one skill):**
 
 ```bash
-git clone https://github.com/OWNER/claude-agent-skills.git
+git clone https://github.com/asilbekruziyev106-ctrl/claude-agent-skills.git
 cp -r claude-agent-skills/skills/auto-git-changelog ~/.claude/skills/
 ```
 
@@ -28,7 +28,7 @@ Copy any folder from `skills/` into `~/.claude/skills/` (all projects) or `.clau
 **With the skills CLI:**
 
 ```bash
-npx skills add OWNER/claude-agent-skills
+npx skills add asilbekruziyev106-ctrl/claude-agent-skills
 ```
 
 **Claude.ai:** zip a skill folder and upload it in Settings → Capabilities → Skills.
